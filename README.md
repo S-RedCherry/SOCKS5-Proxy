@@ -14,7 +14,7 @@
 ## Установка
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/S-RedCherry/SOCKS5-Proxy.git
 cd SOCKS5-Proxy
 npm install
 ```
